@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-14 14:49:19",
+  "timestamp": "2026-12-14 14:49:34",
   "temperature": 34.1,
-  "humidity": 49.9,
+  "humidity": 50.0,
   "unit_temp": "°C",
   "unit_hum": "%"
 }
